@@ -31,6 +31,11 @@ To revert:
 fix_divx.bat -Restore
 ```
 
+## Credits
+
+- **Reverse engineering, root cause analysis & patcher script:** Antigravity (Google DeepMind)
+- **Bug report, testing & repository:** Vic40k
+
 ---
 
 ## Описание на русском
@@ -44,5 +49,9 @@ fix_divx.bat -Restore
 1. Скачайте `fix_divx.bat` и `fix_divx.ps1` в одну папку.
 2. Запустите **`fix_divx.bat`** — скрипт сам найдёт установленные *Dawn of War II* и *Retribution* в Steam, сделает резервную копию `DivxDecoder.dll.bak` и пропатчит 1 байт (`72` → `EB`).
 3. Запускайте игру как обычно (параметр `-nomovies` больше не нужен).
+
+### Авторы
+- **Реверс-инжиниринг, анализ дампа и скрипт патчера:** Antigravity (Google DeepMind)
+- **Тестирование и публикация:** Vic40k
 
 *(Примечание: оригинальный `DivxDecoder.dll` не распространяется в репозитории из уважения к авторским правам — скрипт аккуратно патчит локальный файл пользователя.)*
